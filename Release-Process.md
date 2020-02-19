@@ -6,4 +6,4 @@ The [build](https://github.com/dump247/javapoet-dsl/blob/master/.github/workflow
 
 ## If the release fails
 
-* For maven central, check there are no existing staging repositories in nexus. If a previous release failed and the staging repository still exists, this will cause future releases to fail until the repository is removed.
+* For maven central, check there are no existing staging repositories in nexus. If a previous release failed and the staging repository still exists, this will cause future releases to fail until the repository is removed. Drop the existing staging repositories and restart the publish workflow.
