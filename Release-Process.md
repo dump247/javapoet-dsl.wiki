@@ -6,6 +6,6 @@ The [build](https://github.com/dump247/javapoet-dsl/blob/master/.github/workflow
 
 ## Maven Release Issues
 
-`WrongNumberOfRepositories was thrown with message 'Wrong number of received repositories in state 'open'. Expected 1, received X'. Giving up. Configure longer timeout if necessary.`
+`Wrong number of received repositories in state 'open'. Expected 1, received X'`
 
 This error occurs when there are more than one staging repository in nexus when the release runs. Drop the existing staging repositories in oss.sonatype.org and restart the release workflow. Dropping repositories can take a few minutes, so wait for it to complete.
