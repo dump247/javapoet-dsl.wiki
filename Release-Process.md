@@ -10,4 +10,4 @@ The [build](https://github.com/dump247/javapoet-dsl/blob/master/.github/workflow
 
 This error occurs when there are more than one staging repository in nexus when the release runs. Drop the existing staging repositories in oss.sonatype.org and restart the release workflow. Dropping repositories can take a few minutes, so wait for it to complete.
 
-The release process can end up creating multiple staging repositories (possibly because of retries?). The release process can also fail to due a read timeout with sonatype and leave dangling staging repositories.
+The release process can end up creating multiple staging repositories (possibly because of retries?). The release process can also fail to due a read timeout with sonatype and leave dangling staging repositories. This can make the release process manual and arduous since the staging repos have to be cleaned out before retrying.
