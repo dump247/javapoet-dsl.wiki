@@ -4,6 +4,8 @@ There are two publishing workflows defined: one for maven central and one for gi
 
 The [build](https://github.com/dump247/javapoet-dsl/blob/master/.github/workflows/build.yml) github workflow will automatically create a draft release when a change is merged to master. This draft release can be used to kick of the release process.
 
-## If the release fails
+## Maven Release Issues
 
-* For maven central, check there are no existing staging repositories in nexus. If a previous release failed and the staging repository still exists, this will cause future releases to fail until the repository is removed. Drop the existing staging repositories and restart the publish workflow.
+`WrongNumberOfRepositories was thrown with message 'Wrong number of received repositories in state 'open'. Expected 1, received X'. Giving up. Configure longer timeout if necessary.`
+
+This error occurs when there are more than one staging repository in nexus when the release runs. Drop the existing staging repositories in oss.nexus.org and restart the release workflow.
